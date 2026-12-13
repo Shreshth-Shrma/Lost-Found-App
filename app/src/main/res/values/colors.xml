@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- =========================
+         PRIMARY PURPLE THEME
+         ========================= -->
+
+    <color name="primaryBlue">#6C4FB3</color>
+    <color name="primaryDark">#563D91</color>
+    <color name="accentBlue">#8E70D1</color>
+
+    <!-- Light purple used for cards / secondary surfaces -->
+    <color name="lightBlue">#F0EAF8</color>
+
+    <!-- App background -->
+    <color name="background">#F7F8FC</color>
+
+    <!-- Cards -->
+    <color name="cardBackground">#FFFFFF</color>
+
+    <!-- Icons -->
+    <color name="iconBlue">#6C4FB3</color>
+
+    <!-- =========================
+         TEXT
+         ========================= -->
+
+    <color name="textPrimary">#29272D</color>
+    <color name="textSecondary">#6F6B75</color>
+
+    <!-- =========================
+         STATUS COLORS
+         ========================= -->
+
+    <!-- Found -->
+    <color name="success">#43A047</color>
+
+    <!-- Lost / destructive actions -->
+    <color name="error">#E53935</color>
+
+    <!-- =========================
+         BASIC COLORS
+         ========================= -->
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Keep for compatibility with any existing XML -->
+    <color name="purple_500">#6C4FB3</color>
+
+    <color name="drawerSelected">#E8DEF8</color>
+    <color name="drawerSelectedText">#6200EE</color>
+
+</resources>

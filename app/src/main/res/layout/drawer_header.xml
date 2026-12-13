@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="190dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#F0E7FF">
+
+    <ImageView
+        android:id="@+id/drawerLogo"
+        android:layout_width="220dp"
+        android:layout_height="125dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/app_logo"
+        android:scaleType="fitCenter" />
+
+</LinearLayout>

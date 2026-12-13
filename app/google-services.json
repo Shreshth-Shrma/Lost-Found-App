@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "469796054407",
+    "project_id": "smart-school-lost-and-found",
+    "storage_bucket": "smart-school-lost-and-found.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469796054407:android:44a1727dd87b4a239c9f22",
+        "android_client_info": {
+          "package_name": "com.smartschool.lostandfound"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8RE6utFtExxTdZx0ExmkCPHVPRHcv1cs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
